@@ -94,6 +94,14 @@ const DB_JOURNAL_MODE = 'WAL';
 //const WWW_URL = 'https://__DOMAIN____PATH__/';
 
 /**
+ * LOGO_URL: full URL of the logo displayed in the menu
+ *
+ * If you don't define it, KaraDAV will use its own logo (logo.svg).
+ * @var string
+ */
+//const LOGO_URL = 'https://my.website.example.org/mylogo.svg';
+
+/**
  * WOPI client discovery URL
  * eg. http://onlyoffice.domain.tld/hosting/discovery for OnlyOffice
  * If set to NULL, WOPI support is disabled
@@ -271,6 +279,7 @@ const ERRORS_SHOW = true;
  * Default: ROOT/data/error.log
  *
  * @var string
+ * DEBUG
  */
 const ERRORS_LOG = DATA_ROOT . '/php-error.log';
 
