@@ -7,7 +7,7 @@ name = "KaraDAV"
 description.en = "WebDAV server compatible with ownCloud and NextCloud"
 description.fr = "Server WebDAV compatible avec ownCloud et NextCloud"
 
-version = "0.7.0~ynh1"
+version = "0.8.0~ynh1"
 
 maintainers = [ "OniriCorpe" ]
 
@@ -45,8 +45,8 @@ ram.runtime = "80M"
 
         [resources.sources.main]
         in_subdir = true
-        url = "https://github.com/kd2org/karadav/archive/refs/tags/0.7.0-beta6.tar.gz"
-        sha256 = "684b9e898d4a949240aafc8d9a3433b41097c55a956bbd6e69ea3c3971862beb"
+        url = "https://github.com/kd2org/karadav/archive/refs/tags/0.8.0.tar.gz"
+        sha256 = "1970061563bf7f028338f2d54122f120d509d05457887f6bb6b7b227b7b590e0"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
