@@ -35,10 +35,6 @@ ram.runtime = "80M"
     [install.domain]
     type = "domain"
 
-    #[install.path]
-    #type = "path"
-    #default = "/karadav"
-
 [resources]
 
     [resources.sources]
