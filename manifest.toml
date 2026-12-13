@@ -41,8 +41,8 @@ ram.runtime = "80M"
 
         [resources.sources.main]
         in_subdir = true
-        url = "https://github.com/kd2org/karadav/archive/refs/tags/0.8.0.tar.gz"
-        sha256 = "1970061563bf7f028338f2d54122f120d509d05457887f6bb6b7b227b7b590e0"
+        url = "https://github.com/kd2org/karadav/archive/b1f61f0581c3030a2dfc3a16b250f3db4fabd88c.tar.gz"
+        sha256 = "ad89e34044c3a3262313c200bb963db292fa7a6a74b19c3337b3a2b20bf5ef27"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
